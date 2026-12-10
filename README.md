@@ -4,7 +4,10 @@ A small always-on-top macOS widget that shows the status of your [T3 Code](https
 
 Stay in your browser or editor and still see when an agent needs you.
 
-![icon](icon.png)
+<p>
+  <img src="screenshots/dark.png" alt="T3 Board, dark skin" width="420">
+  <img src="screenshots/light.png" alt="T3 Board, light skin" width="420">
+</p>
 
 ## Features
 
