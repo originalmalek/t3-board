@@ -29,7 +29,7 @@ Stay in your browser or editor and still see when an agent needs you.
 ## Install
 
 ```bash
-git clone https://github.com/<you>/t3-board.git
+git clone https://github.com/originalmalek/t3-board.git
 cd t3-board
 bash build.sh
 ```
